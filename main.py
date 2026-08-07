@@ -616,7 +616,13 @@ class ExcelToSogouApp:
 
                     if mode == 1:
 
-                        line = word
+                        f.write(
+
+                            word
+
+                            + "\n"
+
+                        )
 
 
                     # ==========================
